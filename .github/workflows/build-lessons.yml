@@ -1,0 +1,30 @@
+name: Build lesson site
+on:
+  workflow_dispatch:
+    inputs:
+      source_ref:
+        description: Branch containing the lessons
+        required: true
+        default: lesson/year-10-advanced-factorising-fully
+        type: string
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.source_ref }}
+          persist-credentials: false
+      - name: Package classroom pages
+        run: |
+          test -f index.html
+          mkdir dist
+          cp index.html dist/
+          rsync -a --include='*/' --include='*.html' --include='*.css' --include='*.js' --include='*.svg' --include='*.png' --include='*.webp' --exclude='*' assets courses dist/
+      - uses: actions/upload-artifact@v4
+        with:
+          name: classroom-site
+          path: dist/
+          if-no-files-found: error
