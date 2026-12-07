@@ -89,6 +89,8 @@ For timed exam-style questions, including booklet assessment checks and fresh eq
 
 - Plan the whole topic privately against the approved scope and sequence. Keep unreleased plans, slides and assets outside the public repository, including its branches and pull requests. Keep future starters provisional.
 - Plan approval authorises preparation. Build privately when requested. Publish only the lesson or lessons the teacher explicitly names for release. Add public navigation links at release.
+- At the planning check for Why, verify that students can understand the question with their prior knowledge and resolve it using today's skill. Defer contexts whose payoff requires a later lesson. Revisit the question after modelling when useful.
+- Offer an after-teaching release by explicit request (for example, “Publish Lesson 3 with worked examples”). Keep its files private until the teacher authorises release. Base it on the examples actually taught, include a checked line-by-line solution for each live model and a paired independent attempt. Keep the blank classroom version available and link the distinct catch-up version only on release. Use approved or original material for student publication.
 - Before release, check what the class actually covered, where it is in the program, the latest shared starter ratings and any available weekly homework-check results. Use skill-level patterns to adapt retrieval while preserving spacing and variety. Use the confirmed teaching record when results are unavailable. Keep class feedback private. Verify the released page and links.
 
 ## Building lessons
