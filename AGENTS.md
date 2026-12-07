@@ -44,6 +44,17 @@ Use [Year 10 Advanced Topic 1 Lesson 1](courses/year-10-advanced/solving-quadrat
 - When selecting supplementary questions or additional practice, consult [Dr Austin Maths](https://www.draustinmaths.com/) and [Corbettmaths](https://corbettmaths.com/contents/) where useful. Check the specific resource against the lesson goal, class level and NSW notation. Keep the course booklet and nominated textbook as the primary planning sources. Verify any student-facing link.
 - Where a misconception affects the next teaching decision, consider a spot-the-mistake or diagnostic multiple-choice question. For spot-the-mistake, ask students to identify the first incorrect step, explain why and correct it. For multiple choice, design plausible distractors around specific errors. Record the expected reasoning and how the teacher will respond and recheck understanding.
 
+## Cognitive load in Years 7–11 mathematics
+
+- Identify which steps or representations students need to coordinate and the likely sticking point. Use the prerequisite check to choose a starting point. After practising a component, reconnect it to the whole problem.
+- Use familiar numbers, notation and contexts in a first model when they are incidental to the new decision. Introduce changes deliberately so students can explain their effect.
+- Specify what the teacher writes, explains aloud and pauses for. Keep the completed live model visible for the first matched attempt. Identify the prompt to fade next and the student response that justifies fading it. Move fluent students to independent method choice or unfamiliar applications.
+- Put related information together on slides and in booklets. Label diagrams directly, align annotations with their algebraic steps and keep earlier lines visible when students need to compare them. Give students one clear place to look or write at each stage.
+- Once students know the procedure or representation, occasionally ask them to predict or visualise the next step before writing, sketching or checking it. Interleave methods once students have learnt the methods they need to distinguish.
+- During preview, check the hardest step: can students see the necessary information, identify what to attend to and still make the mathematical decision themselves?
+
+See the [NSW CESE classroom practice guide](https://education.nsw.gov.au/content/dam/main-education/about-us/educational-data/cese/2017-cognitive-load-theory-practice-guide.pdf).
+
 ## Weekly homework checks
 
 - Interleave questions from the current homework with previously confirmed homework pupils have had time to forget. Choose skills that require different decisions, vary their order and omit method headings when choosing a method is part of the check. Map each item to its homework source in the teacher key. Use the results to plan feedback and a delayed retry.
