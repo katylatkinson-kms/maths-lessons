@@ -6,6 +6,8 @@ Read the [shared teaching guide](../../AGENTS.md) and this course guide before p
 
 This course belongs on the [Mathematics Lessons site](https://katylatkinson-kms.github.io/maths-lessons/), under `courses/year-11-advanced/<topic>/`. Use the holiday preparedness program only as a record of revision offered before Year 11. Use the course booklet's Mathematics Advanced version when the Overleaf project also contains Extension material.
 
+Use the [Year 10 Advanced planning and review workflow](../year-10-advanced/AGENTS.md) for this course. Present the topic sequence and timed, slide-by-slide teaching plans in the topic conversation for review. Use the [existing classroom lesson](../year-10-advanced/solving-quadratic-equations/lesson-01.html) as the format reference. After approval and a build request, use the shared Lesson Release Desk for the classroom and worked-example views. Keep Year 11 sources, pace, response formats and booklet homework specific to this course. Provide a PDF or other separate planning document when the teacher asks for that format.
+
 ## Establish what to teach
 
 - Read the approved 2027 Year 11 Advanced scope and sequence and the detailed topic program. Record the term, weeks, lesson allocation, next topic and relevant assessment window. Preserve the approved order, including diagnostic or buffer periods. Flag conflicts between the overview and the detailed program, and propose any change before using it.
