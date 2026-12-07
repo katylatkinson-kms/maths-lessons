@@ -43,7 +43,7 @@ Give realistic timings for thinking, writing, feedback and transitions. Use the 
 
 Allocate around 20 minutes per lesson for students to work independently from the nominated textbook. Give verified exercise, page and subparts. Distribute the time across the lesson where appropriate and count only time students spend working independently. For Set 2 of 5, use the teacher’s previous Set 4 lesson as the benchmark for pace and volume. In Topic 1 Lesson 1, reach Exercise 5B factorisation in the same period as 5A expansion.
 
-Set at least 30 minutes of homework on each route. Mild builds core fluency. Medium varies examples and mixes decisions. Spicy reduces routine repetition and increases reasoning and unfamiliar application. Give each route a comparable workload, a way to check and correct work, and a continuation for students who finish early. Label any optional extension separately.
+Set a separate homework task after every Year 10 Advanced lesson, with at least 30 minutes of work on each route. Consecutive lessons on the same exercise each need their own allocation. Match the lesson plan, website homework and companion booklet. Mild builds core fluency. Medium varies examples and mixes decisions. Spicy reduces routine repetition and increases reasoning and unfamiliar application. Give each route a comparable workload, a way to check and correct work, and a continuation for students who finish early. Label any optional extension separately.
 
 ### Weekly homework check
 
