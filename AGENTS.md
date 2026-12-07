@@ -12,6 +12,8 @@ Build and maintain one mathematics lesson website for multiple year groups and c
 
 Use the nearest course or topic AGENTS.md for its syllabus, teaching sequence, lesson design, resource choices and homework. Keep those details close to the course they apply to. Use each course’s approved scope and sequence for the order of topics and lessons. Create a course-specific guide when a new course needs its own conventions.
 
+For Year 11 Mathematics Advanced, read the [course guide](courses/year-11-advanced/AGENTS.md) before planning a topic or lesson. If the guide is missing or awaiting its initial approval, settle the guide with the teacher before planning.
+
 ## Shared classroom defaults for Years 7–10
 
 Apply this guide’s teaching approach and the defaults below to every new or revised Years 7–10 lesson unless the teacher specifies an exception. A change the teacher identifies as recurring in lesson structure, format, classroom routines or pedagogy belongs in this shared guide. Apply it to future lessons across these years. Keep topic content, examples, retrieval questions, scope and sequence, and textbook references specific to the course and class. Preserve the teacher’s approval step before building a new lesson plan.
