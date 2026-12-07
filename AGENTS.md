@@ -79,6 +79,12 @@ See the [NSW CESE classroom practice guide](https://education.nsw.gov.au/content
 
 - Interleave taught, practised skills within the multiple-choice and short-answer sections. Include opportunities to distinguish similar-looking problems and select a method independently. Keep linked subparts together and name a method when that specific method is being assessed. Draw on earlier learning within the agreed assessment scope. In the teacher plan, map each item to the taught content and the decision being assessed. Keep assessment papers and marking guides private and outside the repository.
 
+## Topic planning and release
+
+- Plan the whole topic privately against the approved scope and sequence. Keep unreleased plans, slides and assets outside the public repository, including its branches and pull requests. Keep future starters provisional.
+- Plan approval authorises preparation. Build privately when requested. Publish only the lesson or lessons the teacher explicitly names for release. Add public navigation links at release.
+- Before release, check what the class actually covered, where it is in the program, the latest shared starter ratings and any available weekly homework-check results. Use skill-level patterns to adapt retrieval while preserving spacing and variety. Use the confirmed teaching record when results are unavailable. Keep class feedback private. Verify the released page and links.
+
 ## Building lessons
 
 - Use Australian English and consistent mathematical notation. Check syllabus references, textbook allocations, answers, units and rounding where applicable.
