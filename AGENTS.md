@@ -79,6 +79,8 @@ See the [NSW CESE classroom practice guide](https://education.nsw.gov.au/content
 - Provide a **New question** control on the same slide. Each use presents a fresh original question testing the same mathematical decision at the same level of difficulty. Direct students to answer in their grid books. Clear previous reveals and associate the new question with its own worked solution and marking guide.
 - Before publishing, verify the booklet reference and silent independent work instructions. Test each reveal and repeated uses of **New question**. Confirm that answers start hidden, each solution answers the displayed question, and its mark allocations add to the total.
 
+For timed exam-style questions, including booklet assessment checks and fresh equivalents, allow approximately 1.5 minutes per mark. Verify the timer against the mark allocation. Continue to time short formative prompts by the thinking and writing they require.
+
 ## End-of-topic tests
 
 - Interleave taught, practised skills within the multiple-choice and short-answer sections. Include opportunities to distinguish similar-looking problems and select a method independently. Keep linked subparts together and name a method when that specific method is being assessed. Draw on earlier learning within the agreed assessment scope. In the teacher plan, map each item to the taught content and the decision being assessed. Keep assessment papers and marking guides private and outside the repository.
