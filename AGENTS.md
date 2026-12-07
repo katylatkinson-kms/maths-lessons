@@ -41,6 +41,9 @@ Use [Year 10 Advanced Topic 1 Lesson 1](courses/year-10-advanced/solving-quadrat
 - Create separate lesson teacher notes only on request. Verify all solutions during preparation. Put concise answers, source references and diagnostic responses in a requested plan. Follow the separate marking-guide requirements for assessments.
 - Give [homework](https://tipsforteachers.co.uk/homework/) a stated purpose: consolidation, spaced retrieval or preparation for the next episode. Provide a way to check and correct work. Return to a question or common error in a later starter or homework check. Follow course guidance for timing and pathways.
 
+- When selecting supplementary questions or additional practice, consult [Dr Austin Maths](https://www.draustinmaths.com/) and [Corbettmaths](https://corbettmaths.com/contents/) where useful. Check the specific resource against the lesson goal, class level and NSW notation. Keep the course booklet and nominated textbook as the primary planning sources. Verify any student-facing link.
+- Where a misconception affects the next teaching decision, consider a spot-the-mistake or diagnostic multiple-choice question. For spot-the-mistake, ask students to identify the first incorrect step, explain why and correct it. For multiple choice, design plausible distractors around specific errors. Record the expected reasoning and how the teacher will respond and recheck understanding.
+
 ## Fortnightly homework checks
 
 - In every course, use a 10–15 minute individual written homework check as the extended starter once every two teaching weeks. Follow it with the lesson’s Pre-knowledge section.
