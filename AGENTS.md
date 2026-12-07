@@ -1,5 +1,9 @@
 # Mathematics Lessons
 
+## Student-facing labels
+
+Use only the year, course, topic and lesson in student-facing material. Keep class sets, rankings and ability-group labels out of titles, navigation, filenames, slides, accessibility text and exported or copied summaries. Use private planning context to pitch the work. Check these surfaces before release.
+
 ## Repository scope
 
 Build and maintain one mathematics lesson website for multiple year groups and courses. Start at the site homepage, then navigate to a course, a topic and an ordered lesson list. Keep existing lesson URLs stable and provide a clear route back to the course and topic.
