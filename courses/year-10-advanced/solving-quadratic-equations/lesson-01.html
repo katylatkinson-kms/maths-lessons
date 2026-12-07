@@ -227,7 +227,7 @@ document.querySelector('.copy-record').onclick = async () => {
     const skill = group.getAttribute('aria-label');
     return skill + ' | ' + (classRatings.get(skill) || 'Not rated');
   });
-  const report = ['2027 Year 10 Advanced Set 2 | Quadratics | Lesson 1 starter', ...rows].join('\n');
+  const report = ['2027 Year 10 Advanced | Quadratics | Lesson 1 starter', ...rows].join('\n');
   try {
     await navigator.clipboard.writeText(report);
     recordStatus.textContent = 'Copied';
