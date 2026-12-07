@@ -55,6 +55,9 @@ Use [Year 10 Advanced Topic 1 Lesson 1](courses/year-10-advanced/solving-quadrat
 
 See the [NSW CESE classroom practice guide](https://education.nsw.gov.au/content/dam/main-education/about-us/educational-data/cese/2017-cognitive-load-theory-practice-guide.pdf).
 
+- Across Years 7–11, use one compact, consistent icon and plain-text action cue on classroom slides. Show pens down during observation or explanation. For a silent live model, give students a feature to watch, model silently, discuss the reasoning, then give a separate cue and time to copy if required. Keep the completed working visible. Cue writing in the appropriate place for recall, guided responses, practice or marking. On mixed-phase slides change the cue when the activity changes. Check cues in the preview. See [Craig Barton on copying and attention](https://tipsforteachers.co.uk/the-myth-of-copying-things-down/).
+- When introducing these routines to a class, briefly explain the purpose of retrieval starters, silent examples, weekly homework checks and interleaved topic tests in student-facing language.
+
 ## Weekly homework checks
 
 - Interleave questions from the current homework with previously confirmed homework pupils have had time to forget. Choose skills that require different decisions, vary their order and omit method headings when choosing a method is part of the check. Map each item to its homework source in the teacher key. Use the results to plan feedback and a delayed retry.
