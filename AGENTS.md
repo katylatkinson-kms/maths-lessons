@@ -47,6 +47,14 @@ Use [Year 10 Advanced Topic 1 Lesson 1](courses/year-10-advanced/solving-quadrat
 - When asked to prepare a check, review the homework records for that fortnight and confirm with the teacher what the class actually did, including skipped or substituted questions. If records are unavailable, ask for the homework list. Write the check after confirmation.
 - Use the confirmed homework to select skills and question types. Match the methods and level of demand, changing numbers or wording where helpful. Provide a student paper with room for working and a separate teacher answer key that maps the questions to the confirmed homework.
 
+## Booklet assessment checks for Years 7–11
+
+- When planning each lesson, check the companion booklet for a suitable past assessment question. When using one, identify the booklet page, question and mathematical skill in the plan. Schedule the check after live modelling, guided work and independent practice. Label it **Check for understanding** in the booklet and lesson.
+- Build a dedicated slide that points students to the question in their booklet. Keep unpublished assessment questions in the private booklet. Tell students: “Work independently and in silence. Show your working. When you finish, check your answer and wait quietly.”
+- Keep solutions hidden until the teacher selects **Show answer and marking guide**. Show the worked solution, total marks and what earns each mark so students can mark their own work. Provide a separate reveal for each part of a multi-part question. Use the school marking guide where available and approved for display. Label any teacher-written allocation **Suggested marking guide**.
+- Provide a **New question** control on the same slide. Each use presents a fresh original question testing the same mathematical decision at the same level of difficulty. Direct students to answer in their grid books. Clear previous reveals and associate the new question with its own worked solution and marking guide.
+- Before publishing, verify the booklet reference and silent independent work instructions. Test each reveal and repeated uses of **New question**. Confirm that answers start hidden, each solution answers the displayed question, and its mark allocations add to the total.
+
 ## Building lessons
 
 - Use Australian English and consistent mathematical notation. Check syllabus references, textbook allocations, answers, units and rounding where applicable.
