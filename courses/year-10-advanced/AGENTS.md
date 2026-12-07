@@ -45,11 +45,12 @@ Allocate around 20 minutes per lesson for students to work independently from th
 
 Set at least 30 minutes of homework on each route. Mild builds core fluency. Medium varies examples and mixes decisions. Spicy reduces routine repetition and increases reasoning and unfamiliar application. Give each route a comparable workload, a way to check and correct work, and a continuation for students who finish early. Label any optional extension separately.
 
-### Fortnightly homework check
+### Weekly homework check
 
-- Once every two teaching weeks, use a 10–15 minute individual written homework check as the extended starter. Follow it with the lesson’s Pre-knowledge section.
-- When asked to make a check, review the homework listed in lesson plans or other available records for that fortnight. Ask the teacher to confirm what the class actually did, including any exercise numbers, selected subparts, skipped questions or substitutions. If the record is unavailable, ask for the homework list. Wait for confirmation before writing the test.
-- Use only the confirmed homework to select skills and question types. Write short questions that match the homework methods and level of demand, with changed numbers or wording where appropriate. Fit the questions and working time into 10–15 minutes. Supply a student-ready written test with room for working and a separate teacher answer key. Map each question to the confirmed homework in the key so the teacher can see what it checks.
+- Interleave questions from the current homework with previously confirmed homework pupils have had time to forget. Choose skills that require different decisions, vary their order and omit method headings when choosing a method is part of the check. Map each item to its homework source in the teacher key. Use the results to plan feedback and a delayed retry.
+- Once each teaching week, use a 15-minute individual written homework check as the extended starter. Follow it with the lesson’s Pre-knowledge section.
+- When asked to make a check, review the homework listed in lesson plans or other available records for the current week and earlier weeks being sampled. Ask the teacher to confirm what the class actually did, including any exercise numbers, selected subparts, skipped questions or substitutions. If the record is unavailable, ask for the homework list. Wait for confirmation before writing the test.
+- Use only the confirmed homework to select skills and question types. Write short questions that match the homework methods and level of demand, with changed numbers or wording where appropriate. Fit the questions and working time into 15-minutes. Supply a student-ready written test with room for working and a separate teacher answer key. Map each question to the confirmed homework in the key so the teacher can see what it checks.
 
 ## Workflow and checks
 
