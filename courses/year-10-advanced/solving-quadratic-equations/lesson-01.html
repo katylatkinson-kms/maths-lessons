@@ -230,13 +230,13 @@ document.querySelector('.copy-record').onclick = async () => {
   const report = ['2027 Year 10 Advanced Set 2 | Quadratics | Lesson 1 starter', ...rows].join('\n');
   try {
     await navigator.clipboard.writeText(report);
-    recordStatus.textContent = 'Copied. Paste into the lesson planning chat.';
+    recordStatus.textContent = 'Copied';
   } catch {
     fallback.value = report;
     fallback.hidden = false;
     fallback.focus();
     fallback.select();
-    recordStatus.textContent = 'Copy the selected results into the lesson planning chat.';
+    recordStatus.textContent = 'Results selected for manual copy.';
   }
 };
 const recallDate = document.querySelector('#recall-date');
