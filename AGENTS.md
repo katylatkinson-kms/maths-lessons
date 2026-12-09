@@ -17,6 +17,20 @@ The teacher's latest explicit decision governs its stated scope. The approved co
 
 Use the approved scope-and-sequence title wherever the lesson is named. If several skills share a lesson number, combine their wording. If one heading spans lessons, select the wording for that period. Honour an approved change of content. Keep the title consistent in the plan, starter, lesson list, classroom and worked views, and companion where it names the lesson.
 
+## Establish prior learning for Years 7–11
+
+For each topic, trace its prerequisites through the NSW syllabus that applied when the cohort studied them. Check the relevant outcome and content points, then use Kambala’s scope and sequence and teaching record to place them in a school year or term. For Years 7–10 use the [NESA Mathematics K–10 outcomes](https://curriculum.nsw.edu.au/learning-areas/mathematics/mathematics-k-10-2022/outcomes) and the [Core and Paths guidance](https://curriculum.nsw.edu.au/learning-areas/mathematics/mathematics-k-10-2022/overview). For Year 11 use the relevant senior course syllabus as well, including [Mathematics Advanced](https://curriculum.nsw.edu.au/learning-areas/mathematics/mathematics-advanced-11-12-2024/overview).
+
+| Class | Where to look for earlier teaching |
+| --- | --- |
+| Year 7 | Stage 3 (Years 5–6), then the Year 7 topics already taught. |
+| Year 8 | The cohort’s Year 7 sequence and completed Year 8 topics within Stage 4. Trace earlier foundations to Stage 3. |
+| Year 9 | Stage 4 (Years 7–8) and the Stage 5 topics already taught in Year 9. |
+| Year 10 | Stage 4, the cohort’s Year 9 sequence and completed Year 10 topics. Verify which Stage 5 Core and Path content this class studied. |
+| Year 11 | The cohort’s Years 9–10 program, including the Stage 5 Paths it took, and earlier lessons in its Year 11 course. |
+
+Record the prerequisite, the syllabus reference and any confirmed teaching in the private topic record. Where only the syllabus establishes exposure, describe it as expected by the end of the stage. Use the teacher’s account to establish the actual year and depth. Use work samples, retrieval or a brief check when fluency affects example choice. Apply this to starters, Prior knowledge activated and the starting level of the I do. Keep the evidence in the plan and the mathematics on the slide.
+
 ## Plan the mathematics
 
 1. Start planning with a fresh question students should answer independently by the end. Solve it. Identify the hardest decision, including a recognition or choice that might leave no written trace. Work backwards to the knowledge and practice it requires. A learning episode can span periods. Use evidence of learning to decide where to resume.
