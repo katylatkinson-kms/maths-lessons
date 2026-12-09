@@ -10,7 +10,7 @@ Build and maintain one mathematics lesson website for multiple year groups and c
 
 ## Course guidance
 
-Use the nearest course or topic AGENTS.md for its syllabus, teaching sequence, lesson design, resource choices and homework. Keep those details close to the course they apply to. Use each course’s approved scope and sequence for the order of topics and lessons. Create a course-specific guide when a new course needs its own conventions.
+Use the nearest course or topic AGENTS.md for its syllabus, teaching sequence, lesson design, resource choices and homework. Keep those details close to the course they apply to. Use each course’s approved scope and sequence for topic order, lesson order and lesson titles. Copy a named lesson title as written. If a lesson has only a number, a shared heading or several content lines, use the relevant content wording for that period. Follow any title or content change the teacher has approved. Use the same lesson title wherever it appears in the plan, lesson list, slides and booklet companion. Create a course-specific guide when a new course needs its own conventions.
 
 For Year 11 Mathematics Advanced, read the [course guide](courses/year-11-advanced/AGENTS.md) before planning a topic or lesson. If the guide is missing or awaiting its initial approval, settle the guide with the teacher before planning.
 
