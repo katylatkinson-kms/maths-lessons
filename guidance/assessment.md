@@ -1,5 +1,20 @@
 # Homework checks and assessments
 
+## Marking guides for Years 7–11
+
+Use these guides for tasks that carry assessment marks, including homework checks used as extended starters, skill checks, past assessment questions used for marks in a lesson, and end-of-topic tests. Students attempt the task independently before seeing answers or marking criteria.
+
+For a homework-check extended starter or other multi-question assessment marked on screen, **Mark your sheet** opens a numbered overview of the answers. From the overview, students can select a question to see how to award its marks and return to the full list. For a single booklet assessment item, use the reveal described below. For a printed assessment, keep the numbered answers and question guides in the separate marking guide.
+
+- **Written response:** Give a worked sample answer and a **Criteria / Marks** table for each separately marked question or part. Describe what earns full marks and what working earns each available level of partial credit. Accept equivalent valid methods unless the question specifies a method.
+- **Assessment multiple-choice:** Give the correct option, its mark value and a brief mathematical reason. This rule applies only when the response earns marks in an assessment. An A–D hinge or mini-whiteboard question used to check understanding during teaching follows the lesson feedback routine, with no mark allocation or assessment marking guide.
+
+## Assessment build check
+
+Before handing over a paper or sharing a private preview, solve every question, part and prepared alternate. Match each to its numbered answer and marking guide. Check the worked answers and criteria for written responses, and confirm that each assessment multiple-choice item has exactly one correct option and that its explanation supports the key. Reconcile marks for parts, questions and sections with the stated total.
+
+In the student view, check that answers and criteria stay hidden throughout the attempt, including when an assessment option is selected. Test the marking control, every question in the overview and the return to the overview. Where **New question** is available, switch after revealing a guide and check that the new attempt starts hidden and reveals its own answer, criteria and marks.
+
 ## Scheduled homework check
 
 The shared default is a 15-minute individual written check once each teaching week as an extended starter, followed by Pre-knowledge. Use any different interval the teacher has approved for the course. Check the actual homework record and confirm what the class completed, including skipped or substituted subparts, before writing the check. Use an existing teacher confirmation where available. If the record is missing, ask for it.
