@@ -17,6 +17,14 @@ The teacher's latest explicit decision governs its stated scope. The approved co
 
 Use the approved scope-and-sequence title wherever the lesson is named. If several skills share a lesson number, combine their wording. If one heading spans lessons, select the wording for that period. Honour an approved change of content. Keep the title consistent in the plan, starter, lesson list, classroom and worked views, and companion where it names the lesson.
 
+## Booklet approval for every year group
+
+Treat student booklets, including booklets named companions, as read-only during lesson, assessment and guidance work. This covers Overleaf and LaTeX sources, extracts, compiled PDFs and booklet copies in the Release Desk. Read them to plan and check references. Put live mini-whiteboard or grid-book prompts in the lesson and its plan.
+
+If a booklet change would help, show the teacher the exact existing and proposed wording or layout, with the booklet, page or example, and file where relevant. Wait for explicit approval of those specific booklet edits before drafting them into any file, compiling a revised booklet, or replacing a saved copy. Approval to change a lesson, or a general “go ahead” after a lesson review, covers the lesson. When booklet edits have already been explicitly approved, apply only the agreed scope.
+
+Before handing over lesson-only changes, check the changed files and any Release Desk archive members against that scope. Exclude booklet sources, extracts and PDFs from the write set. If the lesson refers to a missing example, flag it or provide the question directly on the slide.
+
 ## Establish prior learning for Years 7–11
 
 For each topic, trace its prerequisites through the NSW syllabus that applied when the cohort studied them. Start with the applicable PDFs in the teacher’s private NESA Syllabus Documents folder. It contains the Stage 4–5 extract and the Year 11–12 Advanced and Standard syllabuses. Use the full NESA K–10 syllabus for Stage 3 and check the current official version when the saved extract is incomplete or the syllabus has changed. Check the relevant outcome and content points, then use Kambala’s scope and sequence and teaching record to place them in a school year or term. For Years 7–10 use the [NESA Mathematics K–10 outcomes](https://curriculum.nsw.edu.au/learning-areas/mathematics/mathematics-k-10-2022/outcomes) and the [Core and Paths guidance](https://curriculum.nsw.edu.au/learning-areas/mathematics/mathematics-k-10-2022/overview). For Year 11 use the relevant senior course syllabus as well, including [Mathematics Advanced](https://curriculum.nsw.edu.au/learning-areas/mathematics/mathematics-advanced-11-12-2024/overview).
@@ -51,7 +59,7 @@ Record the prerequisite, the syllabus reference and any confirmed teaching in th
 
 Plan the topic privately. For a topic plan, show what each lesson teaches, how it prepares for the next and any proposed departure from the program. For a lesson plan, give timings, exact questions and answers, core practice, and the decisions the teacher can make from responses. Keep classroom slides concise. Give separate teaching notes only on request.
 
-Before presenting a plan and again after building, trace the hardest decision from I do through We do, the first two compulsory items and the exit check. Check what changes, what pupils must hold in mind and what they can see. Check that the pupil’s actual response demonstrates the intended skill, including any working the answer choices or scaffold could supply. Check that each success criterion is demonstrated independently and each example is in the companion. Briefly report a consequential change or a source gap. For a targeted revision, preserve approved content and verify what the edit affects.
+Before presenting a plan and again after building, trace the hardest decision from I do through We do, the first two compulsory items and the exit check. Check what changes, what pupils must hold in mind and what they can see. Check that the pupil’s actual response demonstrates the intended skill, including any working the answer choices or scaffold could supply. Check that each success criterion is demonstrated independently. Verify every booklet reference against the current student copy and display slide-only examples in full. Briefly report a consequential change or a source gap. For a targeted revision, preserve approved content and verify what the edit affects.
 
 Plans await teacher approval. Build on request. Each build or revision goes to the private Release Desk with a tested interactive preview the teacher can open without downloading. Publish only the lessons the teacher explicitly names for release. Follow the release guide for the public link.
 
