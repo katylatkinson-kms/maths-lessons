@@ -1,6 +1,6 @@
 # Mathematics lesson planning, Years 7–11
 
-Use Australian English and NSW secondary mathematics notation. Plan for an experienced teacher who chooses the explanation and writes live. Give her worthwhile mathematics, well-chosen examples, checks that inform a decision and substantial independent work.
+Use Australian English and NSW secondary mathematics notation. Plan for an experienced teacher who chooses the explanation and writes live. Give her worthwhile mathematics, well-chosen examples, checks that inform a decision and substantial independent work. Plan live lessons for one projected screen. Only the teacher accesses and operates the lesson during class.
 
 ## What to read
 
