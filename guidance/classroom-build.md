@@ -26,9 +26,17 @@ Use [Year 10 Advanced Topic 1 Lesson 1](../courses/year-10-advanced/solving-quad
 - Put each homework exercise reference and action on its own line. A route selector is suitable. Show **Mark and correct your work**, ask students to mark every answer and redo errors, and give the printed answer pages in the nominated edition. Flag unverified pages in the plan. Check that the allocation matches the companion.
 - Put **Before you leave** after homework. Display five numbered lines. 1) Record your homework in your planner. 2) Return any borrowed equipment. 3) Check the floor for rubbish or equipment. 4) Straighten the tables and tuck in your chair. 5) Check your uniform and wait silently to be dismissed. Close with a short farewell such as “Good progress today. Have a great day!”
 
+## Teacher handwriting and PDF export for Years 7–11
+
+Every classroom lesson supports writing directly on every slide with an Apple Pencil, other stylus or mouse. Use the shared Release Desk writing tools when building the private master and its standalone preview. The teacher can switch between black, blue and red pens, a yellow highlighter, a whole-stroke eraser and Undo. Keep navigating, scrolling and revealing questions usable between marks. Keep writing attached to the lesson, slide and question that was showing. Preserve it when moving between slides and after a reload in the same browser tab where session storage is available.
+
+Provide Export PDF on every lesson. Include the annotated slides in lesson order with the questions, visible diagrams, relevant reveals and the teacher’s writing. Allow the teacher to save the PDF and use the device’s share or print functions when supported.
+
 ## Check the private preview
 
 Solve all questions and variants. Check units, rounding, diagrams, printed pages, answer keys and student links. Open classroom and worked views at projection and narrow widths. Run the live lesson from the teacher’s device alone. Check that each student prompt can be completed from the projection and the available class materials. Wording such as “show your board” or “mark your sheet” tells students what to do while the teacher operates the controls. Test Back, Next, slide map, pen cues, timers, every reveal and fresh question. Reveal a paired example in both iPad orientations and check that both questions remain side by side. Check the first and last slides, the complete model and paired attempt, visible practice, matched marking guides and saved live writing. Check that students can see what the hardest decision needs while still having to make it themselves.
+
+On each build, write on a starter and a model, reveal the guided attempt, change slides and return. Check the three colours and highlighter, erase one stroke, undo the erasure and reload in the same browser tab. Open an exported PDF and confirm the annotations, visible question or diagram and slide order. Check both iPad orientations and the private interactive preview.
 
 For a lesson containing a marked assessment task, including a homework-check extended starter, complete the [Years 7–11 assessment build check](assessment.md#assessment-build-check) in the private preview.
 
