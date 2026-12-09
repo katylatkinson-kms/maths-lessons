@@ -23,7 +23,7 @@ Interleave current homework with earlier confirmed homework that students have h
 
 ## Booklet assessment item in a lesson
 
-Check the current companion for a suitable past assessment question when planning each lesson. Record the printed page, item and skill. Schedule it after modelling, guided work and independent practice. In the booklet, use a yellow box headed **Kambala Past Assessment Question**. For Year 10 Advanced, place the source line inside the yellow box, immediately below its heading. Give the year, paper title, question number and part, and marks on one line before the question. For other courses, put the assessment reference under the box.
+Check the current topic booklet for a suitable past assessment question when planning each lesson. Record the printed page, item and skill. Schedule it after modelling, guided work and independent practice. In the booklet, use a yellow box headed **Kambala Past Assessment Question**. For Year 10 Advanced, place the source line inside the yellow box, immediately below its heading. Give the year, paper title, question number and part, and marks on one line before the question. For other courses, put the assessment reference under the box.
 
 Title the slide **Check for understanding** and point to the item in the private booklet. Put each instruction on its own line: work independently and in silence, show working, check your own working when finished and wait quietly. The teacher selects **Show answer and marking guide** when the class is ready to mark. Reveal each part separately. Show the worked solution, total marks and what earns each mark. Use the approved school guide if available. Label teacher-written allocations **Suggested marking guide**.
 

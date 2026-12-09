@@ -9,13 +9,13 @@ Start with this guide, the relevant course AGENTS.md if present, and any guide f
 | Task | Additional source |
 | --- | --- |
 | Plan a topic or lesson | Approved course scope and sequence, relevant program section, current department booklet, nominated textbook and the class benchmark identified in the course guide. For retrieval, consult the cohort's previous study and teaching record. |
-| Build, revise or release a lesson | [Classroom resources and release](guidance/classroom-build.md), the current Release Desk course template and editable companion. For a small edit, use the relevant sections and check affected views. |
+| Build, revise or release a lesson | [Classroom resources and release](guidance/classroom-build.md), the current Release Desk course template. For a small edit, use the relevant sections and check affected views. |
 | Plan a homework check, select a booklet assessment item or build a test | [Homework checks and assessments](guidance/assessment.md), using the section for that task. |
 | Plan Year 11 Advanced | Read the [Year 11 Advanced guide](courses/year-11-advanced/AGENTS.md) before planning. If it is missing or awaiting initial approval, settle the course guidance with the teacher first. |
 
 The teacher's latest explicit decision governs its stated scope. The approved course documents establish content, order, titles, allocations and assessments. Course guidance sets local requirements. Shared classroom defaults apply across Years 7–10. Year 11 follows the shared teaching approach with its course requirements. Add a course guide when a course needs its own conventions. If approved sources conflict on a decision that matters, identify it and seek clarification only where the existing record cannot settle it. Record a recurring classroom change here or in the relevant shared guide once. Keep course exceptions in the course guide and lesson decisions in the private topic record.
 
-Use the approved scope-and-sequence title wherever the lesson is named. If several skills share a lesson number, combine their wording. If one heading spans lessons, select the wording for that period. Honour an approved change of content. Keep the title consistent in the plan, starter, lesson list, classroom and worked views, and companion where it names the lesson.
+Use the approved scope-and-sequence title wherever the lesson is named. If several skills share a lesson number, combine their wording. If one heading spans lessons, select the wording for that period. Honour an approved change of content. Keep the title consistent in the plan, starter, lesson list, classroom and worked views, and any student sheet that names the lesson.
 
 ## Booklet approval for every year group
 
@@ -57,7 +57,7 @@ Record the prerequisite, the syllabus reference and any confirmed teaching in th
 
 ## Before handing work over
 
-Plan the topic privately. For a topic plan, show what each lesson teaches, how it prepares for the next and any proposed departure from the program. For a lesson plan, give timings, exact questions and answers, core practice, and the decisions the teacher can make from responses. Keep classroom slides concise. Give separate teaching notes only on request.
+Plan the topic privately. For a topic plan, show what each lesson teaches, how it prepares for the next and any proposed departure from the program. For a lesson plan, give timings, exact questions and answers, core practice, and the decisions the teacher can make from responses. Keep classroom slides concise. Give separate teaching notes only on request. Plan a separate student sheet only when a homework check, an end-of-topic test or a specific independent practice task needs one. Otherwise plan for the projection, grid books and existing class materials.
 
 Before presenting a plan and again after building, trace the hardest decision from I do through We do, the first two compulsory items and the exit check. Check what changes, what pupils must hold in mind and what they can see. Check that the pupil’s actual response demonstrates the intended skill, including any working the answer choices or scaffold could supply. Check that each success criterion is demonstrated independently. Verify every booklet reference against the current student copy and display slide-only examples in full. Briefly report a consequential change or a source gap. For a targeted revision, preserve approved content and verify what the edit affects.
 
