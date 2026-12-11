@@ -34,3 +34,11 @@ Use **New question** on the same slide for a fresh original grid-book question t
 Use the sequence actually taught, changes the teacher made and the practice the class completed. Check past assessments for that year and course for layout, style, level of challenge, timing and mark allocations. Write original questions. Include multiple-choice and short-answer sections. Interleave taught decisions within each section, keep linked subparts together and name a method where that method is the intended assessment.
 
 For a plan, give duration, section marks and question-by-question coverage. Map each item to taught content and the decision it assesses. Wait for approval before writing the paper. For a build, deliver a student paper and separate worked marking guide with mark allocations. Verify every solution, exactly one correct option in each multiple-choice item, mark totals and realistic timing. Keep assessment materials private, outside the repository and off public pages.
+
+### Projected marking in Years 7–11
+
+Use the Year 11 Advanced Lesson 1 classroom test layout for every end-of-topic lesson. Students attempt the printed paper first. **Mark your sheet** opens the numbered answer overview. Selecting a question or subpart opens its marking criteria and worked sample answer. Keep the pen, timer and slide navigation available.
+
+Give each algebraic step its own line, including substitutions, rearrangements and the final result. Keep each fraction, radical and bracketed expression together. Show the criteria beside the working on the projector. On narrow screens, stack the sample answer above the criteria. If a solution is too long for one screen, split it at a meaningful mathematical step.
+
+Before delivery, open the overview and every marking panel at projector, tablet and phone sizes. Check the longest expressions and subpart labels. Every line must fit horizontally and the final answer must be visible above the fixed toolbar. Verify that the teacher can return to the overview and select a follow-up.
