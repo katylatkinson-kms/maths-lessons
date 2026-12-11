@@ -13,3 +13,17 @@ Use this guide for approved booklet work. For changes to an existing booklet, fo
 5. **Make the LaTeX easy to edit.** Keep one source file per coherent teaching section. Use the booklet’s existing box definitions and give examples and diagrams unique labels. Use `pgfplots` for new coordinate graphs and `tkz-euclide` for angle markings. Compile and inspect the affected pages for legibility, working space, page breaks and resolved references.
 
 6. **Deliver one full package, then supply extracts.** For the first review, provide the compiled PDF and complete Overleaf source. Put a uniquely named placeholder at each agreed gap and give the teacher a short list of what needs populating. For subsequent edits, provide the exact filename, a unique line or marker to find, and a copyable LaTeX block. State whether to insert or replace it. Supply another full package only when requested.
+
+## Year 10 formatting conventions
+
+Use the latest approved Solving Quadratics booklet as the Year 10 Advanced format reference. Match its cover, typography, heading hierarchy, margins and homework summary. Apply subsequent approved Year 10 conventions consistently across topics. Keep the three homework routes in separate ruled rows, with exercise references and an answers line. Use the approved booklet for another year group as that year's reference.
+
+Use green **Key idea** boxes for mathematical facts and a plain **Method** heading with numbered steps for procedures. Base methods on the teacher's supplied teaching examples. Repeat the same short action names beside worked substitutions. Use colour to connect a coefficient, coordinate or substitution with its corresponding working or diagram. For feature lists, use black text on contrasting coloured highlights and match each highlight to a coloured diagram feature. Retain labels, symbols and line styles so colour is not the sole cue.
+
+Use thin, fully enclosed **Solution** boxes with blank working space by default. Divide a box where this helps connect algebra, a table or a sketch. Give each graphing subpart its own axes and working area. Use ungridded axes for sketches, with space positioned to suit the expected graph. Use numbered ticks for table plotting. Supplied graphs used to read coordinates may retain their grid. Use fully enclosed tables for short comparisons such as equation, concavity and vertex.
+
+Size working space by solving the question first. Allow room for substitutions, rearrangement, exact roots and a clearly labelled sketch. Keep each question or complete subpart with its solution space on the same page. Keep a reference method, its worked calculation and finished diagram together. Split long sets between complete parts and label continuations. Remove unnecessary fixed gaps while preserving writing room and readable type.
+
+Put approved Desmos investigations immediately before their associated Key idea boxes and make their links clickable in the PDF. Verify calculator procedures against the manual for the exact model and place them beside the examples that use them.
+
+Before a final handover, solve every question and check plotted points, intercepts, vertices, signs, units and contextual restrictions. Render every page and check question-to-solution pairing, box borders, working space, labels, page breaks and contents references. Check PDF links and compilation warnings. Verify source years, question parts and marks on assessment extracts, and disclose any unavailable marking guide. Preserve teaching-example numbering when inserting assessment boxes.
