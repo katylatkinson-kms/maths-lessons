@@ -11,6 +11,8 @@ For every Years 7–11 lesson build or revision, keep the master in the private 
 
 Apply this check before selecting a hosting skill or creating a project. A request to preview does not authorise public GitHub Pages publication.
 
+Before handing over, compare the final link with the preview file recorded for that lesson. Confirm that the linked artifact is the current standalone HTML classroom preview, its controls work, and it opens through ChatGPT file preview. A hosted Site URL or Release Desk ZIP link does not pass this delivery check. Keep the verified file ID and link with the lesson record, and reuse that file identity for revisions.
+
 ## Private master and student materials
 
 Use the latest Kambala_Lesson_Release_Desk.zip and its course template. Keep one master per lesson at `Lessons/courses/<course>/<topic>/lesson-NN.html`. Keep the booklet question, verified workedSteps and paired attempt together. Generate classroom and worked views from that master so retrieval, practice and homework agree. For a small edit, change its source and check every view it feeds.
