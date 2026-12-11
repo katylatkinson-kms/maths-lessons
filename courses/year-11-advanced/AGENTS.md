@@ -9,6 +9,10 @@ Use the [shared planning guide](../../AGENTS.md) for the teaching sequence, retr
 - Draw most I do examples from the current Kambala Mathematics Advanced booklet. Select the Advanced version where the Overleaf project includes Extension material. Record the printed page, example and part in the plan, and identify adaptations there. Map the selected parts to the decisions in the first compulsory textbook questions. Use a further booklet part for guided practice when it introduces a change students must recognise, such as a domain restriction after an algebraic simplification.
 - Use CambridgeMATHS NSW Stage 6 Mathematics Advanced Year 11, second edition (2025), ISBN 9781009654708. Use Maths in Focus where the program assigns it. Verify printed exercise and answer pages and the assigned subparts.
 
+## Choosing recall questions
+
+Use the four recall intervals to revisit skills at the level this cohort last used them. Choose short questions that reveal a mathematical decision in the answer or one line of working. For example, ask students to collect terms with reordered factors and different powers, or to simplify a fraction while retaining an original exclusion. Use a simpler item when the latest class results identify a specific gap. Keep the core questions achievable in the starter time, allow time for correction and give early finishers a related extension. Preserve diagnostic follow-ups selected from the preceding lesson.
+
 ## Mathematical demand in a 55-minute period
 
 Start familiar procedures at the cohort’s most recent level. Check them briskly. If one group needs another model, let secure students begin practice. For a widespread error, model the missing step and recheck the class. Extend through method choice, justification and unfamiliar forms within Advanced. Label optional Extension 1 work explicitly when requested.
