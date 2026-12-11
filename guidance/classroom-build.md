@@ -1,5 +1,18 @@
 # Classroom resources and release
 
+## Preview routing check
+
+For every Years 7–11 lesson build or revision, use the teacher's existing private GitHub Release Desk preview workflow. A request for a “private preview” authorises that route; it does not authorise choosing a different hosting platform.
+
+Before invoking any Site creation, hosting, deployment or preview tool:
+
+1. Locate the established Release Desk preview procedure and its existing destination from the current project files or private topic record. Verify the destination rather than inventing a repository, branch or URL.
+2. Confirm that the preview will remain private and that it displays the current lesson master. A branch or pull request in the public repository is not a private preview.
+3. Use the existing route and return its verified interactive link. Saving the Release Desk ZIP alone does not fulfil the preview request.
+4. If the route is missing, inaccessible or fails, preserve the build privately and report the specific blocker. Ask for only the missing access or location. Do not create a ChatGPT Site, a new hosting project or another preview service as a fallback. Use another platform only when the teacher explicitly names or approves that platform.
+
+Apply this check before selecting a hosting skill or creating a project, not just before the final reply. Keep the preview destination and the latest verified link in the private topic record so the next session can resume the same workflow. A request to preview does not authorise public GitHub Pages publication.
+
 ## Private master and student materials
 
 Use the latest Kambala_Lesson_Release_Desk.zip and its course template. Keep one master per lesson at `Lessons/courses/<course>/<topic>/lesson-NN.html`. Keep the booklet question, verified workedSteps and paired attempt together. Generate classroom and worked views from that master so retrieval, practice and homework agree. For a small edit, change its source and check every view it feeds.
