@@ -37,7 +37,7 @@ For a plan, give duration, section marks and question-by-question coverage. Map 
 
 ### Projected marking in Years 7–11
 
-Use the Year 11 Advanced Lesson 1 classroom test layout for every end-of-topic lesson. Students attempt the printed paper first. **Mark your sheet** opens the numbered answer overview. Selecting a question or subpart opens its marking criteria and worked sample answer. Keep the pen, timer and slide navigation available.
+Use the Year 11 Advanced Lesson 1 classroom test layout for every Years 7–11 homework check and end-of-topic test. Students attempt the printed paper first. **Mark your sheet** opens the numbered answer overview. Keep an All answers control and numbered question or subpart buttons across the top of the marking area. Selecting a button opens that question’s marking criteria and worked sample answer in the same marking area. Keep the buttons available in every panel so the teacher can jump directly between questions or return to the answer overview. Wrap the buttons on narrow screens. Keep the pen, timer and slide navigation available.
 
 Give each algebraic step its own line, including substitutions, rearrangements and the final result. Keep each fraction, radical and bracketed expression together. Show the criteria beside the working on the projector. On narrow screens, stack the sample answer above the criteria. If a solution is too long for one screen, split it at a meaningful mathematical step.
 
