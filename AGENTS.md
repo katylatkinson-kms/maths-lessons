@@ -19,6 +19,8 @@ Use the approved scope-and-sequence title wherever the lesson is named. If sever
 
 ## Booklet approval for every year group
 
+Use one approved booklet format within each year group. Follow the relevant course booklet guide for the current reference and its approved refinements. When the teacher requests an updated booklet, check the whole document for consistent headings, colours, homework layout and solution-space conventions. Apply topic-specific decisions within their stated scope.
+
 Treat student booklets, including booklets named companions, as read-only during lesson, assessment and guidance work. This covers Overleaf and LaTeX sources, extracts, compiled PDFs and booklet copies in the Release Desk. Use the existing department booklet to plan and check references. For a lesson edit, change the named lesson and regenerate its affected views. Put live mini-whiteboard or grid-book prompts in the lesson and its plan.
 
 If a booklet change would help, show the teacher the exact existing and proposed wording or layout, with the booklet, page or example, and file where relevant. Wait for explicit approval of those specific booklet edits before drafting them into any file, compiling a revised booklet, or replacing a saved copy. Approval to change a lesson, or a general “go ahead” after a lesson review, covers the lesson. When booklet edits have already been explicitly approved, apply only the agreed scope.
