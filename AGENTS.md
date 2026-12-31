@@ -91,6 +91,16 @@ Compare the teaching choice that most affects learning with one credible alterna
 
 Include a **Pedagogical decisions** section in every teacher-facing lesson plan. Keep it readable in under a minute. Explain the two or three choices that matter most, the relevant teaching principle or research and the evidence for this class. Give the alternative considered and why the chosen approach fits better. Name the main misconception, the precise prompt or working that would expose it, any material assumption and what student response would change the plan. Keep the full review private and the summary off student slides.
 
+## Visual attention check for every lesson in Years 7–11
+
+Apply this check when planning, building, revising and reviewing every lesson, including revision and assessment. Identify what pupils should look at first and what they should do. Give every visible element a purpose at that moment.
+
+- Keep the current question and space for live working prominent. Reveal prompts, hints and answers when needed. Keep related information together when pupils need to compare examples, graphs or steps. Preserve the four-box starter and other established routines.
+- Use colour consistently to show mathematical meaning or signal an action. Pair it with labels or symbols. Remove decorative emphasis and distracting movement.
+- Keep teacher controls visually secondary. Tuck away occasional tools such as export and settings while teaching. Keep pen, navigation, timers, reveals and mini-whiteboard controls easy to reach when needed. Preserve all required functions and written annotations.
+- Make independent practice easy to start. Show the task and reference, time available and a clear “Finished?” action. Keep later homework and optional support from competing with the first task.
+- Before handover, inspect the rendered pupil view at projection size, including reveals and active tools. Check readability, competing prompts, clipping and space to write. Check smaller screens and PDF output for lost content. Record what changed or why simultaneous content helps, and flag any checks still outstanding.
+
 ## Before handing work over
 
 Plan the topic privately. For a topic plan, show what each lesson teaches, how it prepares for the next and any proposed departure from the program. In every lesson plan, give timings, exact questions and answers, and core practice. Make the mathematical progression visible in the plan. Complete the required pedagogical review and include the Pedagogical decisions section before sharing the plan. Leave judgements about pace and reteaching to the teacher. Keep classroom slides concise. Leave rule explanations to the teacher during live modelling. When pupils need a written reminder, follow the teacher’s lesson examples and highlight one short key idea at the bottom of the slide. Give separate teaching notes only on request. Plan a separate student sheet only when a homework check, an end-of-topic test or a specific independent practice task needs one. Otherwise plan for the projection, grid books and existing class materials.
